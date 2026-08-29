@@ -1,0 +1,7 @@
+{
+  "name": "Video Color & FX Studio",
+  "description": "Real-time video color grading, cinematic looks, and visual effects studio with AI-powered styling, presets, and high-performance filters.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
